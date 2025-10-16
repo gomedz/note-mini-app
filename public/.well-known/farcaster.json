@@ -1,7 +1,7 @@
 {
-  "frame": {
+  "miniapp": {
     "name": "Note Mini App",
-    "version": "1.0.0",
+    "version": "1",
     "iconUrl": "https://note-mini-app.vercel.app/icon.png",
     "homeUrl": "https://note-mini-app-base.vercel.app",
     "imageUrl": "https://note-mini-app-base.vercel.app/image.png",
