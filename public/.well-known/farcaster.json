@@ -1,0 +1,24 @@
+{
+  "frame": {
+    "name": "Note Mini App",
+    "version": "1.0.0",
+    "iconUrl": "https://note-mini-app.vercel.app/icon.png",
+    "homeUrl": "https://note-mini-app-base.vercel.app",
+    "imageUrl": "https://note-mini-app-base.vercel.app/image.png",
+    "splashImageUrl": "https://note-mini-app-base.vercel.app/splash.png",
+    "splashBackgroundColor": "#6200EA",
+    "webhookUrl": "https://note-mini-app-base.vercel.app/api/webhook",
+    "subtitle": "Daily Note",
+    "description": "note anything you like and be productive",
+    "primaryCategory": "productivity",
+    "tags": [
+      "social",
+      "productivity"
+    ]
+  },
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  }
+}
