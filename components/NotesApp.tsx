@@ -12,7 +12,7 @@ type Note = {
   created_at: string;
 };
 
-export default function NotesApp(): JSX.Element {
+export default function NotesApp() {
   const [email, setEmail] = useState('');
   const [user, setUser] = useState<any | null>(null);
   const [notes, setNotes] = useState<Note[]>([]);
