@@ -61,7 +61,7 @@ export default function NotesApp() {
   const fetchNotes = async () => {
     setLoading(true);
     const { data, error } = await supabase
-      .from<Note>('notes')
+      .from('notes')
       .select('*')
       .order('created_at', { ascending: false });
     setLoading(false);
